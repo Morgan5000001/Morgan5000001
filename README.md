@@ -35,7 +35,7 @@ I'm passionate about building flexible, modular gameplay architectures and exper
 <!-- steam-box-recent start -->
 🎮 Recently played Steam games
 ```text
-🎮 AFK Journey                      🕘 19 hrs 3 mins
+🎮 AFK Journey                      🕘 19 hrs 13 mins
 🎮 BLEACH Brave Souls - 3D Action   🕘 452 hrs 38 mins
 🎮 Jujutsu Kaisen Phantom Parade    🕘 0 hrs 17 mins
 🎮 Revolution Idle                  🕘 0 hrs 11 mins

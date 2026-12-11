@@ -35,7 +35,7 @@ I'm passionate about building flexible, modular gameplay architectures and exper
 <!-- steam-box-recent start -->
 🎮 Recently played Steam games
 ```text
-🎮 AFK Journey                      🕘 29 hrs 28 mins
+🎮 AFK Journey                      🕘 29 hrs 29 mins
 🎮 TBH: Task Bar Hero               🕘 1 hrs 24 mins
 🎮 BLEACH Brave Souls - 3D Action   🕘 453 hrs 26 mins
 🎮 Megabonk                         🕘 28 hrs 8 mins

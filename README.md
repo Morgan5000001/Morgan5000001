@@ -35,7 +35,7 @@ I'm passionate about building flexible, modular gameplay architectures and exper
 <!-- steam-box-recent start -->
 🎮 Recently played Steam games
 ```text
-🎮 Path of Exile 2                  🕘 302 hrs 51 mins
+🎮 Path of Exile 2                  🕘 308 hrs 25 mins
 🎮 ELDEN RING                       🕘 99 hrs 36 mins
 🎮 AFK Journey                      🕘 30 hrs 40 mins
 🎮 BLEACH Brave Souls - 3D Action   🕘 453 hrs 44 mins
@@ -47,7 +47,7 @@ I'm passionate about building flexible, modular gameplay architectures and exper
 🎮 Steam playtime leaderboard
 ```text
 🎮 BLEACH Brave Souls - 3D Action   🕘 453 hrs 44 mins
-🎮 Path of Exile 2                  🕘 302 hrs 51 mins
+🎮 Path of Exile 2                  🕘 308 hrs 25 mins
 🎮 Albion Online                    🕘 171 hrs 22 mins
 🎮 The Seven Deadly Sins: Origin    🕘 148 hrs 18 mins
 🎮 ELDEN RING                       🕘 99 hrs 36 mins

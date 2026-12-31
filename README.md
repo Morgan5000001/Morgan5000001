@@ -36,10 +36,10 @@ I'm passionate about building flexible, modular gameplay architectures and exper
 🎮 Recently played Steam games
 ```text
 🎮 Path of Exile 2                  🕘 319 hrs 9 mins
-🎮 ELDEN RING                       🕘 99 hrs 36 mins
 🎮 Todo Crew                        🕘 4 hrs 8 mins
-🎮 The Seven Deadly Sins: Origin    🕘 149 hrs 37 mins
-🎮 AFK Journey                      🕘 30 hrs 40 mins
+🎮 The Seven Deadly Sins: Origin    🕘 150 hrs 32 mins
+🎮 ELDEN RING                       🕘 99 hrs 36 mins
+🎮 AFK Journey                      🕘 30 hrs 41 mins
 ```
 <!-- Powered by https://github.com/torresflo/steam-box-for-readme . -->
 <!-- steam-box-recent end -->
@@ -50,7 +50,7 @@ I'm passionate about building flexible, modular gameplay architectures and exper
 🎮 BLEACH Brave Souls - 3D Action   🕘 453 hrs 44 mins
 🎮 Path of Exile 2                  🕘 319 hrs 9 mins
 🎮 Albion Online                    🕘 171 hrs 22 mins
-🎮 The Seven Deadly Sins: Origin    🕘 149 hrs 37 mins
+🎮 The Seven Deadly Sins: Origin    🕘 150 hrs 32 mins
 🎮 ELDEN RING                       🕘 99 hrs 36 mins
 ```
 <!-- Powered by https://github.com/torresflo/steam-box-for-readme . -->

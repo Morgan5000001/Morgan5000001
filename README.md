@@ -38,8 +38,8 @@ I'm passionate about building flexible, modular gameplay architectures and exper
 🎮 Path of Exile 2                  🕘 319 hrs 55 mins
 🎮 Todo Crew                        🕘 4 hrs 8 mins
 🎮 The Seven Deadly Sins: Origin    🕘 150 hrs 42 mins
-🎮 ELDEN RING                       🕘 99 hrs 36 mins
 🎮 AFK Journey                      🕘 30 hrs 41 mins
+🎮 BLEACH Brave Souls - 3D Action   🕘 453 hrs 44 mins
 ```
 <!-- Powered by https://github.com/torresflo/steam-box-for-readme . -->
 <!-- steam-box-recent end -->
